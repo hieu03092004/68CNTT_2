@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Bai1_6"/>
+        <attribute name="authors" value="hieutt"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-26 11:25:39 AM"/>
+        <attribute name="created" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzAzOjI3OjQ5IFBNOzI5OTE="/>
+        <attribute name="edited" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI2OzExOjI1OjM5IEFNOzM7MzA4Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <output expression="&quot;Nhap n=&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n%2==0">
+                <then>
+                    <output expression="n &amp; &quot; la so chan&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="n &amp; &quot; la so le&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Bai1_5"/>
+        <attribute name="authors" value="hieutt"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-25 03:58:49 PM"/>
+        <attribute name="created" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzAzOjA4OjEyIFBNOzI5ODA="/>
+        <attribute name="edited" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzAzOjU4OjQ5IFBNOzI7MzEwNA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="P" type="Integer" array="False" size=""/>
+            <declare name="r" type="Integer" array="False" size=""/>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="A" type="Real" array="False" size=""/>
+            <output expression="&quot;Nhap so tien goc:&quot;" newline="True"/>
+            <input variable="P"/>
+            <output expression="&quot;Nhap vao lai suat nam:&quot;" newline="True"/>
+            <input variable="r"/>
+            <output expression="&quot;Nhap vao so nam:&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="A" expression="P*(1+r/100)^n"/>
+            <output expression="&quot;So tien nhan duoc voi so tien goc &quot; &amp;P &amp;&quot; trieu dong &quot; &amp; &quot;lai suat &quot; &amp;r &amp;&quot;% &quot; &amp;&quot;sau &quot; &amp;n &amp; &quot; nam la:&quot; &amp; ToFixed(A,5) &amp;&quot; (trieu dong)&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

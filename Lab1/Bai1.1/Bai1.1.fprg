@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Bai1.1"/>
+        <attribute name="authors" value="hieutt"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-25 03:54:26 PM"/>
+        <attribute name="created" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzA3OjU4OjA0IEFNOzI5NzU="/>
+        <attribute name="edited" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzAzOjU0OjI2IFBNOzI7MzA5NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="R1" type="Integer" array="False" size=""/>
+            <declare name="R2" type="Integer" array="False" size=""/>
+            <declare name="Rtd" type="Real" array="False" size=""/>
+            <output expression="&quot;Nhap gia tri cua R1,R2&quot;" newline="True"/>
+            <input variable="R1"/>
+            <input variable="R2"/>
+            <assign variable="Rtd" expression="R1*R2/(R1+R2)"/>
+            <output expression="ToFixed(Rtd,2)" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

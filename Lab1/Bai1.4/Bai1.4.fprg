@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Bai1.4"/>
+        <attribute name="authors" value="hieutt"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-09-25 03:56:57 PM"/>
+        <attribute name="created" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzAyOjM1OjI3IFBNOzI5ODU="/>
+        <attribute name="edited" value="aGlldXR0O0RFU0tUT1AtMlAzMVJMQjsyMDI2LTA5LTI1OzAzOjU2OjU3IFBNOzI7MzEwMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="S" type="Real" array="False" size=""/>
+            <output expression="&quot;Nhap vao do dai cua canh tam giac deu&quot;" newline="True"/>
+            <input variable="a"/>
+            <assign variable="S" expression="a*a*sqrt(3)/4"/>
+            <output expression="&quot;Dien tich tam giac deu canh &quot; &amp; ToFixed(a,2) &amp; &quot;la:&quot; &amp; ToFixed(S,5)" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
